@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/moji.patch
+!/pet_uart.h
+!/stm32_uart.c
+!/LICENSE-xiaozhi.txt
+!/.gitattributes
